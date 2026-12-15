@@ -8,17 +8,18 @@ This code allows for an LED panel to display a light pattern that flashes to the
 1. Plug the 5V power supply into the wall, ensuring that it is properly connected to the LED panel
 2. Plug the USB port connected to the Arduino into your computer
 3. Ensure both Arduino IDE and Processing are installed into your computer
-  - Arduino IDE download instructions can be found here
-  - Processing download instructions can be found here
+    - Arduino IDE download instructions can be found here
+    - Processing download instructions can be found here
 4. Download the .zip file of code included below and extract all
 5. Open `BeatOnPanel_arduino.ino` and `BeatOnPanel_processing.pde` in Arduino IDE and Processing respectively
 6. Ensure that line 46 in the Processing code (`String portName = Serial.list()[0];`) calls the port on your computer that the Arduino is connected to
 7. First upload the Arduino code and wait until the lights on the Arduino Mega have stopped flashing
 8. Now, run the Processing code and enjoy the show!
+
 Notes: 
 - To change the song either:
-  1. Choose from the list of .mp3 files in the data folder within BeatOnPanel_processing and change "midnight_sun.mp3" in line 29 in the Processing code to “your_choice.mp3”
-  2. Upload your own .mp3 file into the data folder and change "midnight_sun.mp3" in line 29 in the Processing code to “your_song_name.mp3”
+    1. Choose from the list of .mp3 files in the data folder within BeatOnPanel_processing and change "midnight_sun.mp3" in line 29 in the Processing code to “your_choice.mp3”
+    2. Upload your own .mp3 file into the data folder and change "midnight_sun.mp3" in line 29 in the Processing code to “your_song_name.mp3”
 - To change the switch the design of the LED panel set mainPattern in line 18 of the Processing code to true
 - Hold down the button behind the LED panel to flash a uniform color to the beat
 
