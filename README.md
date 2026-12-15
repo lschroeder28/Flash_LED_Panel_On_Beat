@@ -30,4 +30,4 @@ Notes:
 - SPST push button - to temporarily change the design of the LED panel at any time
 
 ## Circuit Schematic
-![schematic of arduino mega](src/ArduinoSchematic.png)
+![schematic of arduino mega](/src/ArduinoSchematic.png)
