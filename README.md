@@ -31,3 +31,8 @@ Notes:
 
 ## Circuit Schematic
 ![schematic of arduino mega](/src/ArduinoSchematic.png)
+
+Notes:
+- The 32 pin connector on the bottom of the schematic is just an enlarged view of the 32 pin connector at the bottom of the Arduino (SchemaLite wouldn’t let me connect wires to that connector)
+- The LED Panel is also connected to a 5V power supply by a direct plug
+
