@@ -28,3 +28,6 @@ Notes:
 - 5V power supply - the power from the Arduino Mega was not sufficient to effectively power the LED panel
 - Arduino Mega 2560 - an Arduino UNO does not have the processing power to control all LEDs on the 32x32 panel
 - SPST push button - to temporarily change the design of the LED panel at any time
+
+## Circuit Schematic
+![schematic of arduino mega](src/ArduinoSchematic.png)
